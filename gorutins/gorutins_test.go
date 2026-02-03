@@ -1,2 +1,1 @@
-package gorutins_test
-
+package main
